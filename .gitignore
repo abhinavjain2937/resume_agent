@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & environment
+.env
+
+# Personal data & generated resumes (keep private!)
+data/profiles/*
+!data/profiles/.gitkeep
+data/generated/*
+!data/generated/.gitkeep
+*.aux
+*.log
+*.out
